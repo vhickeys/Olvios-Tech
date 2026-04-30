@@ -55,7 +55,7 @@ include_once 'components/color-switcher.php';
                     <div>
                         <span class="n4-color fs-eight fw-medium d-block">Project Start Date</span>
                         <span class="n5-color fs-six fw-medium">
-                            <?= date("d M, Y", strtotime($portfolio_details['date'])) ?>
+                            <?= date("d M, Y", strtotime($portfolio_details['start_date'])) ?>
                         </span>
                     </div>
                     <div>
